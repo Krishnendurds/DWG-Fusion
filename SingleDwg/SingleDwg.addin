@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RDS Tool</Name>
+    <Assembly>SingleDwg\SingleDwg.dll</Assembly>
+    <AddInId>6D0F3C58-4B0E-4C0B-9E55-5B0B1F6A2C11</AddInId>
+    <FullClassName>SingleDwg.App</FullClassName>
+    <VendorId>RDS</VendorId>
+  </AddIn>
+</RevitAddIns>

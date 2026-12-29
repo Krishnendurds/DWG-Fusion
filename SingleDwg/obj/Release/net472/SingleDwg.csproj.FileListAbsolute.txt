@@ -1,0 +1,7 @@
+C:\RDS\Projects\Revit Plugin\SingleDwg\bin\Release\net472\SingleDwg.dll
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.csproj.AssemblyReference.cache
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.GeneratedMSBuildEditorConfig.editorconfig
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.AssemblyInfoInputs.cache
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.AssemblyInfo.cs
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.csproj.CoreCompileInputs.cache
+C:\RDS\Projects\Revit Plugin\SingleDwg\obj\Release\net472\SingleDwg.dll

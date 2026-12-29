@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\RDS\\Projects\\Revit Plugin\\SingleDwg\\SingleDwg.csproj": {}
+  },
+  "projects": {
+    "C:\\RDS\\Projects\\Revit Plugin\\SingleDwg\\SingleDwg.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\RDS\\Projects\\Revit Plugin\\SingleDwg\\SingleDwg.csproj",
+        "projectName": "SingleDwg",
+        "projectPath": "C:\\RDS\\Projects\\Revit Plugin\\SingleDwg\\SingleDwg.csproj",
+        "packagesPath": "C:\\Users\\KrishnenduVR\\.nuget\\packages\\",
+        "outputPath": "C:\\RDS\\Projects\\Revit Plugin\\SingleDwg\\obj\\",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "configFilePaths": [
+          "C:\\Users\\KrishnenduVR\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net472",
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          },
+          "net472": {
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\KrishnenduVR\\AppData\\Local\\Microsoft\\dotnet-sdk\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        },
+        "net472": {
+          "targetAlias": "net472",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\KrishnenduVR\\AppData\\Local\\Microsoft\\dotnet-sdk\\sdk\\8.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

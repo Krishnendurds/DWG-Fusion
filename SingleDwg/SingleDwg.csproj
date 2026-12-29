@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- net472 serves Revit 2019-2024, net8.0-windows serves Revit 2025 and newer.
+       Both are built against the Revit 2019 API (the oldest), so every call used exists in all versions.
+       "dotnet build -c Release" also installs the add-in for each year. -->
+  <PropertyGroup>
+    <TargetFrameworks>net472;net8.0-windows</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI" HintPath="C:\Program Files\Autodesk\Revit 2019\RevitAPI.dll" Private="false" />
+    <Reference Include="RevitAPIUI" HintPath="C:\Program Files\Autodesk\Revit 2019\RevitAPIUI.dll" Private="false" />
+    <Reference Include="Microsoft.CSharp" Condition="'$(TargetFramework)' == 'net472'" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <Target Name="Install" AfterTargets="Build" Condition="'$(Configuration)' == 'Release' And '$(TargetFramework)' != ''">
+    <ItemGroup>
+      <Year Include="2019;2020;2021;2022;2023;2024" Condition="'$(TargetFramework)' == 'net472'" />
+      <Year Include="2025;2026" Condition="'$(TargetFramework)' != 'net472'" />
+    </ItemGroup>
+    <!-- A file that Revit has open is skipped with a warning: close Revit and build again. -->
+    <Copy SourceFiles="$(OutputPath)SingleDwg.dll" DestinationFolder="$(APPDATA)\Autodesk\Revit\Addins\%(Year.Identity)\SingleDwg" ContinueOnError="WarnAndContinue" Retries="1" />
+    <Copy SourceFiles="SingleDwg.addin" DestinationFolder="$(APPDATA)\Autodesk\Revit\Addins\%(Year.Identity)" ContinueOnError="WarnAndContinue" Retries="1" />
+  </Target>
+</Project>
